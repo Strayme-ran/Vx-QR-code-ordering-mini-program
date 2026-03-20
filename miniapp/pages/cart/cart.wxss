@@ -1,0 +1,167 @@
+.container {
+  padding-bottom: 120rpx;
+}
+
+.cart-list {
+  background: var(--white);
+  border-radius: 16rpx;
+  margin: 20rpx;
+  padding: 20rpx;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid var(--border-color);
+  gap: 20rpx;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+.item-image {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 8rpx;
+  flex-shrink: 0;
+  background: #f0f0f0;
+}
+
+.item-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0; /* 允许文字换行 */
+}
+
+.item-name {
+  font-size: 28rpx;
+  margin-bottom: 10rpx;
+  word-break: break-all;
+  overflow-wrap: break-word;
+}
+
+.item-spec {
+  font-size: 24rpx;
+  color: var(--text-secondary);
+  margin-bottom: 8rpx;
+}
+
+.item-price {
+  font-size: 32rpx;
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.item-quantity {
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+}
+
+.qty-btn {
+  width: 50rpx;
+  height: 50rpx;
+  min-width: 50rpx;
+  max-width: 50rpx;
+  text-align: center;
+  background: var(--bg-color);
+  border: 1rpx solid var(--border-color);
+  border-radius: 8rpx;
+  font-size: 32rpx;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.qty-input {
+  width: 80rpx;
+  height: 50rpx;
+  min-width: 80rpx;
+  max-width: 80rpx;
+  text-align: center;
+  font-size: 28rpx;
+  background: var(--white);
+  border: 1rpx solid var(--border-color);
+  border-radius: 8rpx;
+  padding: 0 !important;
+  margin: 0 10rpx !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty {
+  text-align: center;
+  padding: 200rpx 0;
+  color: var(--text-light);
+}
+
+.order-info {
+  background: var(--white);
+  border-radius: 16rpx;
+  margin: 20rpx;
+  padding: 20rpx;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 0;
+}
+
+.info-label {
+  font-size: 28rpx;
+  color: var(--text-secondary);
+}
+
+.info-input {
+  width: 100rpx;
+  text-align: right;
+  font-size: 28rpx;
+}
+
+.submit-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx;
+  background: var(--white);
+  box-shadow: 0 -2rpx 8rpx rgba(0, 0, 0, 0.1);
+}
+
+.total-info {
+  display: flex;
+  align-items: baseline;
+}
+
+.total-label {
+  font-size: 28rpx;
+  color: var(--text-secondary);
+}
+
+.total-amount {
+  font-size: 40rpx;
+  color: var(--primary-color);
+  font-weight: bold;
+  margin-left: 10rpx;
+}
+
+.submit-btn {
+  background: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: 30rpx;
+  padding: 16rpx 40rpx;
+  font-size: 28rpx;
+}

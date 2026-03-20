@@ -1,0 +1,106 @@
+.container {
+  min-height: 100vh;
+  background: var(--bg-color);
+  padding: 30rpx;
+}
+
+.order-info {
+  background: var(--white);
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid var(--border-color);
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-size: 28rpx;
+  color: var(--text-secondary);
+}
+
+.value {
+  font-size: 28rpx;
+  color: var(--text-primary);
+  font-weight: bold;
+}
+
+.amount {
+  font-size: 40rpx;
+  color: var(--primary-color);
+}
+
+.payment-methods {
+  background: var(--white);
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+}
+
+.section-title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 30rpx;
+}
+
+.payment-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20rpx;
+  width: 100%;
+  height: 100rpx;
+  border-radius: 12rpx;
+  font-size: 32rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  border: none;
+}
+
+.payment-btn.wechat {
+  background: #07c160;
+  color: var(--white);
+}
+
+.payment-btn.cash {
+  background: #ff9800;
+  color: var(--white);
+}
+
+.payment-btn:last-child {
+  margin-bottom: 0;
+}
+
+.icon {
+  font-size: 40rpx;
+}
+
+.actions {
+  background: var(--white);
+  border-radius: 16rpx;
+  padding: 30rpx;
+}
+
+.cancel-btn {
+  width: 100%;
+  height: 88rpx;
+  background: var(--white);
+  color: var(--text-secondary);
+  border: 2rpx solid var(--border-color);
+  border-radius: 12rpx;
+  font-size: 28rpx;
+}
+
+button[disabled] {
+  opacity: 0.6;
+}

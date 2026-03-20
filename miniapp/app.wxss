@@ -1,0 +1,29 @@
+@import "styles/theme.wxss";
+
+page {
+  background-color: var(--bg-color);
+  font-size: 28rpx;
+  color: var(--text-color);
+}
+
+.container {
+  padding: 20rpx;
+}
+
+.btn {
+  background-color: var(--primary-color);
+  color: #ffffff;
+  border-radius: 8rpx;
+  padding: 20rpx 40rpx;
+  font-size: 28rpx;
+}
+
+.btn:active {
+  opacity: 0.8;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 2rpx solid var(--primary-color);
+  color: var(--primary-color);
+}

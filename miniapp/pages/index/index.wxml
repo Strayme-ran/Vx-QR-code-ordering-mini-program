@@ -1,0 +1,46 @@
+<view class="container">
+  <view class="shop-info" wx:if="{{shopInfo}}">
+    <view class="shop-header">
+      <text class="shop-name">{{shopInfo.name}}</text>
+      <text class="shop-status {{shopInfo.status === 1 ? 'open' : 'closed'}}">{{shopInfo.status === 1 ? '营业中' : '已打烊'}}</text>
+    </view>
+    <view class="shop-item">
+      <text class="shop-label">联系电话</text>
+      <text class="shop-value">{{shopInfo.phone}}</text>
+    </view>
+    <view class="shop-item">
+      <text class="shop-label">营业时间</text>
+      <text class="shop-value">{{shopInfo.businessHours}}</text>
+    </view>
+    <view class="shop-item">
+      <text class="shop-label">门店地址</text>
+      <text class="shop-value">{{shopInfo.address}}</text>
+    </view>
+  </view>
+
+  <view class="table-section">
+    <view class="section-title">请选择桌号</view>
+    <view class="table-grid">
+      <view 
+        class="table-item {{selectedTable === item ? 'selected' : ''}}" 
+        wx:for="{{tableList}}" 
+        wx:key="*this"
+        bindtap="selectTable"
+        data-table="{{item}}">
+        {{item}}
+      </view>
+    </view>
+  </view>
+
+  <view class="empty" wx:if="{{!shopInfo && !loading}}">
+    <text>暂无店铺信息</text>
+  </view>
+
+  <view class="loading" wx:if="{{loading}}">
+    <text>加载中...</text>
+  </view>
+
+  <view class="btn-container">
+    <button class="btn" bindtap="goToMenu" disabled="{{!selectedTable}}">开始点餐</button>
+  </view>
+</view>

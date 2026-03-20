@@ -1,0 +1,14 @@
+<view class="container">
+  <view class="card">
+    <view class="row">
+      <text class="label">当前店铺</text>
+      <text class="value">{{shopId}}</text>
+    </view>
+    <view class="row">
+      <text class="label">当前桌号</text>
+      <text class="value">{{tableNo || '未选择'}}</text>
+    </view>
+  </view>
+
+  <button class="danger-btn" bindtap="logout">退出登录</button>
+</view>

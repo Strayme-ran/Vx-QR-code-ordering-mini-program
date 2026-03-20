@@ -1,0 +1,136 @@
+.container {
+  min-height: 100vh;
+  background: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40rpx;
+}
+
+.login-card {
+  background: #ffffff;
+  border-radius: 24rpx;
+  padding: 80rpx 60rpx;
+  width: 100%;
+  max-width: 600rpx;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.08);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-placeholder {
+  width: 120rpx;
+  height: 120rpx;
+  margin-bottom: 30rpx;
+  border-radius: 16rpx;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 48rpx;
+  font-weight: bold;
+}
+
+.logo-placeholder::before {
+  content: "餐";
+}
+
+.btn-text {
+  font-size: 32rpx;
+  font-weight: 500;
+}
+
+.app-name {
+  display: block;
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 16rpx;
+  text-align: center;
+  width: 100%;
+}
+
+.app-desc {
+  display: block;
+  font-size: 28rpx;
+  color: #666666;
+  margin-bottom: 80rpx;
+  text-align: center;
+  width: 100%;
+  line-height: 1.4;
+}
+
+.login-section {
+  margin-top: 40rpx;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-btn {
+  width: 100%;
+  height: 96rpx;
+  background: #07c160;
+  color: #ffffff;
+  border: none;
+  border-radius: 12rpx;
+  font-size: 32rpx;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30rpx;
+  box-shadow: 0 4rpx 12rpx rgba(7, 193, 96, 0.2);
+  transition: all 0.2s ease;
+  text-align: center;
+}
+
+.login-btn:active {
+  transform: scale(0.98);
+  box-shadow: 0 2rpx 6rpx rgba(7, 193, 96, 0.1);
+}
+
+.login-btn::after {
+  border: none;
+}
+
+.login-tips {
+  display: block;
+  font-size: 28rpx;
+  color: #6c757d;
+  line-height: 1.5;
+  margin-top: 20rpx;
+  text-align: center;
+  width: 100%;
+  padding: 0 20rpx;
+  box-sizing: border-box;
+}
+
+.logout-section {
+  margin-top: 40rpx;
+}
+
+.logout-btn {
+  width: 100%;
+  height: 88rpx;
+  background: #ffffff;
+  color: #dc3545;
+  border: 2rpx solid #dc3545;
+  border-radius: 12rpx;
+  font-size: 28rpx;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.logout-btn:active {
+  background: #dc3545;
+  color: #ffffff;
+}
+
+.logout-btn::after {
+  border: none;
+}

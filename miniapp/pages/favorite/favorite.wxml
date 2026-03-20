@@ -1,0 +1,23 @@
+<view class="container">
+  <view class="favorite-list" wx:if="{{favorites.length > 0}}">
+    <view class="favorite-item" wx:for="{{favorites}}" wx:key="id">
+      <image class="favorite-image" src="{{item.dishImage || '/images/food.png'}}" mode="aspectFill"></image>
+      <view class="favorite-info">
+        <text class="favorite-name">{{item.dishName}}</text>
+        <text class="favorite-desc">{{item.dishDescription || '暂无描述'}}</text>
+        <view class="favorite-bottom">
+          <text class="favorite-price">¥{{item.dishPrice}}</text>
+          <button class="remove-btn" bindtap="removeFavorite" data-dish-id="{{item.dishId}}">取消收藏</button>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="empty" wx:if="{{favorites.length === 0 && !loading}}">
+    <text>暂无收藏</text>
+  </view>
+
+  <view class="loading" wx:if="{{loading}}">
+    <text>加载中...</text>
+  </view>
+</view>

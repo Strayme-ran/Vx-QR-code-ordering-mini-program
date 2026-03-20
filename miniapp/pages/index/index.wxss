@@ -1,0 +1,134 @@
+.container {
+  padding: 20rpx;
+  padding-bottom: 120rpx;
+}
+
+.shop-info {
+  background: var(--white);
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  box-shadow: var(--shadow);
+}
+
+.shop-name {
+  font-size: 36rpx;
+  font-weight: bold;
+  display: block;
+}
+
+.shop-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+
+.shop-status {
+  font-size: 24rpx;
+  border-radius: 999rpx;
+  padding: 8rpx 20rpx;
+}
+
+.shop-status.open {
+  color: #1f8f4d;
+  background: #e8f7ef;
+}
+
+.shop-status.closed {
+  color: #b54708;
+  background: #fff4e8;
+}
+
+.shop-item {
+  display: flex;
+  margin-bottom: 12rpx;
+}
+
+.shop-item:last-child {
+  margin-bottom: 0;
+}
+
+.shop-label {
+  width: 140rpx;
+  font-size: 24rpx;
+  color: var(--text-secondary);
+}
+
+.shop-value {
+  flex: 1;
+  font-size: 24rpx;
+  color: var(--text-color);
+}
+
+.section-title {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: var(--text-color);
+  margin-bottom: 20rpx;
+}
+
+.table-section {
+  background: var(--white);
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  box-shadow: var(--shadow);
+}
+
+.table-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20rpx;
+}
+
+.table-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 120rpx;
+  background: var(--bg-color);
+  border-radius: 12rpx;
+  font-size: 32rpx;
+  font-weight: bold;
+  color: var(--text-color);
+  border: 2rpx solid transparent;
+  transition: all 0.3s;
+}
+
+.table-item.selected {
+  background: var(--primary-color);
+  color: var(--white);
+  border-color: var(--primary-color);
+}
+
+.empty, .loading {
+  text-align: center;
+  padding: 100rpx 0;
+  color: var(--text-light);
+}
+
+.btn-container {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20rpx;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.btn {
+  width: 100%;
+  background: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: 30rpx;
+  padding: 30rpx;
+  font-size: 32rpx;
+  font-weight: bold;
+}
+
+.btn[disabled] {
+  background: var(--text-light);
+}

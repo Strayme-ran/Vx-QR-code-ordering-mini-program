@@ -1,0 +1,38 @@
+<view class="container">
+  <view wx:if="{{pendingOrders.length > 0}}">
+    <view style="padding: 20rpx 10rpx; color: #ff6b6b; font-weight: bold;">待完成订单</view>
+    <view class="order-list">
+      <view class="order-item" wx:for="{{pendingOrders}}" wx:key="id" bindtap="goToDetail" data-id="{{item.id}}">
+        <view class="order-header">
+          <text class="order-no">订单号：{{item.orderNo}}</text>
+          <text class="order-status">待完成</text>
+        </view>
+        <view class="order-body">
+          <text class="order-time">{{item.createdAt}}</text>
+          <text class="order-amount">¥{{item.totalAmount}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="order-list" wx:if="{{otherOrders.length > 0}}">
+    <view class="order-item" wx:for="{{otherOrders}}" wx:key="id" bindtap="goToDetail" data-id="{{item.id}}">
+      <view class="order-header">
+        <text class="order-no">订单号：{{item.orderNo}}</text>
+        <text class="order-status">{{getStatusText(item.status)}}</text>
+      </view>
+      <view class="order-body">
+        <text class="order-time">{{item.createdAt}}</text>
+        <text class="order-amount">¥{{item.totalAmount}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="empty" wx:if="{{pendingOrders.length === 0 && otherOrders.length === 0 && !loading}}">
+    <text>暂无订单</text>
+  </view>
+
+  <view class="loading" wx:if="{{loading}}">
+    <text>加载中...</text>
+  </view>
+</view>

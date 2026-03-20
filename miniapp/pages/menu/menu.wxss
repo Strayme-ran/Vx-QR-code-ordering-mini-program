@@ -1,0 +1,275 @@
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.category-sidebar {
+  width: 180rpx;
+  background: var(--bg-color);
+}
+
+.category-list {
+  height: 100%;
+}
+
+.category-item {
+  padding: 30rpx 20rpx;
+  font-size: 26rpx;
+  text-align: center;
+  border-bottom:1rpx solid var(--border-color);
+}
+
+.category-item.active {
+  background: var(--white);
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.dish-content {
+  flex:1;
+  background: var(--white);
+}
+
+.dish-list {
+  height: calc(100vh - 100rpx);
+  padding: 20rpx;
+}
+
+.dish-item {
+  display: flex;
+  padding: 20rpx;
+  margin-bottom: 20rpx;
+  background: var(--bg-color);
+  border-radius: 12rpx;
+  min-height: 200rpx;
+}
+
+.dish-image {
+  width: 160rpx;
+  height: 160rpx;
+  border-radius: 8rpx;
+  margin-right: 20rpx;
+  flex-shrink: 0;
+  background: #f0f0f0;
+}
+
+.dish-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.dish-name {
+  font-size: 28rpx;
+  font-weight: bold;
+  margin-bottom: 8rpx;
+}
+
+.dish-desc {
+  font-size: 24rpx;
+  color: var(--text-secondary);
+  margin-bottom: 16rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dish-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-top: auto;
+}
+
+.dish-actions {
+  display: flex;
+  gap: 12rpx;
+  align-items: center;
+}
+
+.favorite-btn {
+  background: #fdf6ec;
+  color: #e6a23c;
+  border: 1rpx solid #f5dab1;
+  border-radius: 24rpx;
+  padding: 6rpx 20rpx;
+  font-size: 22rpx;
+  white-space: nowrap;
+}
+
+.favorite-btn.favorited {
+  background: #e6a23c;
+  color: white;
+  border-color: #e6a23c;
+}
+
+.add-btn {
+  background: var(--primary-color);
+  color: var(--white);
+  border-radius: 24rpx;
+  padding: 6rpx 20rpx;
+  font-size: 22rpx;
+  white-space: nowrap;
+}
+
+.dish-price {
+  font-size: 32rpx;
+  color: var(--primary-color);
+  font-weight: bold;
+  margin-right: 10rpx;
+}
+
+.empty-tip {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400rpx;
+  color: var(--text-secondary);
+  font-size: 28rpx;
+}
+
+.loading-tip {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400rpx;
+  color: var(--text-secondary);
+  font-size: 28rpx;
+}
+
+.cart-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 30rpx;
+  background: var(--white);
+  box-shadow: 0 -2rpx 8rpx rgba(0, 0, 0, 0.1);
+  height: 100rpx;
+  box-sizing: border-box;
+}
+
+.cart-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-count {
+  font-size: 24rpx;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.cart-total {
+  font-size: 32rpx;
+  color: var(--primary-color);
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+.cart-btn {
+  background: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: 30rpx;
+  padding: 20rpx 48rpx;
+  font-size: 30rpx;
+  font-weight: bold;
+}
+
+.spec-mask {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 999;
+}
+
+.spec-dialog {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #fff;
+  border-top-left-radius: 18rpx;
+  border-top-right-radius: 18rpx;
+  z-index: 1000;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.spec-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22rpx 24rpx;
+  border-bottom: 1rpx solid #f2f2f2;
+}
+
+.spec-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+}
+
+.spec-close {
+  font-size: 44rpx;
+  line-height: 44rpx;
+  width: 44rpx;
+  text-align: center;
+  color: #999;
+}
+
+.spec-body {
+  max-height: 60vh;
+  overflow: auto;
+  padding: 10rpx 24rpx 0 24rpx;
+}
+
+.spec-section {
+  margin-top: 18rpx;
+}
+
+.spec-section-title {
+  display: block;
+  font-size: 26rpx;
+  color: #666;
+  margin-bottom: 12rpx;
+}
+
+.spec-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14rpx;
+}
+
+.spec-option {
+  padding: 12rpx 20rpx;
+  border-radius: 24rpx;
+  border: 1rpx solid #e5e5e5;
+  color: #333;
+  font-size: 26rpx;
+  background: #fff;
+}
+
+.spec-option.active {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+  background: #fff6f6;
+}
+
+.spec-footer {
+  padding: 18rpx 24rpx 22rpx 24rpx;
+  border-top: 1rpx solid #f2f2f2;
+}
+
+.spec-confirm {
+  background: var(--primary-color);
+  color: #fff;
+  border-radius: 14rpx;
+}

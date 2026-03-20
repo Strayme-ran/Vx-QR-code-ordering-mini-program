@@ -1,0 +1,10 @@
+{
+  "name": "thesis-tools",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "docx": "^9.5.1",
+    "exceljs": "^4.4.0"
+  }
+}
+

@@ -1,0 +1,36 @@
+<view class="container">
+  <view class="cart-list" wx:if="{{cart.length > 0}}">
+    <view class="cart-item" wx:for="{{cart}}" wx:key="cartKey">
+      <image class="item-image" src="{{item.image || '/images/food.png'}}" mode="aspectFill"></image>
+      <view class="item-info">
+        <text class="item-name">{{item.name}}</text>
+        <text class="item-spec" wx:if="{{item.specText}}">{{item.specText}}</text>
+        <text class="item-price">¥{{item.price}}</text>
+      </view>
+      <view class="item-quantity">
+        <button class="qty-btn" bindtap="changeQuantity" data-index="{{index}}" data-delta="-1">-</button>
+        <input class="qty-input" type="number" value="{{item.quantity}}" bindinput="onQuantityInput" data-index="{{index}}" />
+        <button class="qty-btn" bindtap="changeQuantity" data-index="{{index}}" data-delta="1">+</button>
+      </view>
+    </view>
+  </view>
+
+  <view class="empty" wx:if="{{cart.length === 0}}">
+    <text>购物车为空</text>
+  </view>
+
+  <view class="order-info" wx:if="{{cart.length > 0}}">
+    <view class="info-row">
+      <text class="info-label">用餐人数</text>
+      <input class="info-input" type="number" value="{{peopleCount}}" bindinput="changePeopleCount" />
+    </view>
+  </view>
+
+  <view class="submit-bar" wx:if="{{cart.length > 0}}">
+    <view class="total-info">
+      <text class="total-label">合计：</text>
+      <text class="total-amount">¥{{totalAmount}}</text>
+    </view>
+    <button class="submit-btn" bindtap="submitOrder">提交订单</button>
+  </view>
+</view>
