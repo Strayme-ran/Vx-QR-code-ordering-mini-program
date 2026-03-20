@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 扫码点餐小程序
 
 一个完整的单店扫码点餐解决方案，包含后端服务、微信小程序和管理后台。
@@ -865,3 +866,7 @@ mvn clean spring-boot:run -DskipTests
 ---
 
 🎉 **扫码点餐小程序** - 让点餐更简单，让管理更高效！
+=======
+# Vx-QR-code-ordering-mini-program
+微信扫码点餐小程序毕设
+>>>>>>> f51c3b31d625556cf7e1aa3621792d77af77cdb1
